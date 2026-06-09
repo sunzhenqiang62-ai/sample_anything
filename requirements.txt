@@ -1,0 +1,13 @@
+# Template matching (DINOv2 exemplar detection)
+# Install PyTorch first for your platform, e.g.:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+#
+# DINOv2 weights are downloaded automatically on first run via torch.hub.
+
+Pillow>=9.0
+opencv-python>=4.5
+numpy>=1.21
+scipy>=1.10
+torch>=2.0
+torchvision>=0.15
+gradio>=4.0
